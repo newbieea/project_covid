@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COVID-19 - Informasi & Pencegahan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">COVID-19 Info</div>
+            <ul class="nav-menu">
+                <li><a href="#beranda" class="nav-link active" data-section="beranda">Beranda</a></li>
+                <li><a href="#informasi" class="nav-link" data-section="informasi">Informasi</a></li>
+                <li><a href="#gejala" class="nav-link" data-section="gejala">Gejala</a></li>
+                <li><a href="#pencegahan" class="nav-link" data-section="pencegahan">Pencegahan</a></li>
+                <li><a href="#kontak" class="nav-link" data-section="kontak">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Beranda Section -->
+    <section id="beranda" class="section active">
+        <div class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Cegah COVID-19</h1>
+                    <p>Informasi Lengkap tentang Virus Corona</p>
+                    <button class="btn btn-primary" onclick="scrollToSection('informasi')">Pelajari Lebih Lanjut</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="info-cards">
+                <div class="card">
+                    <div class="card-icon">ℹ️</div>
+                    <h3>Informasi</h3>
+                    <p>Pelajari apa itu COVID-19 dan bagaimana virus ini menyebar</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🏥</div>
+                    <h3>Gejala</h3>
+                    <p>Kenali gejala-gejala COVID-19 yang perlu diwaspadai</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🛡️</div>
+                    <h3>Pencegahan</h3>
+                    <p>Tips dan tindakan pencegahan yang efektif</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Informasi Section -->
+    <section id="informasi" class="section">
+        <div class="container">
+            <h2>Informasi COVID-19</h2>
+            <div class="content-grid">
+                <div class="content-box">
+                    <h3>Apa itu COVID-19?</h3>
+                    <p>COVID-19 adalah penyakit yang disebabkan oleh virus SARS-CoV-2. Virus ini pertama kali ditemukan di Wuhan, China pada akhir 2019 dan kemudian menyebar ke seluruh dunia.</p>
+                </div>
+                <div class="content-box">
+                    <h3>Bagaimana Virus Menyebar?</h3>
+                    <p>Virus COVID-19 menyebar melalui:</p>
+                    <ul>
+                        <li>Tetesan air liur (droplet) dari batuk atau bersin</li>
+                        <li>Kontak dekat dengan orang yang terinfeksi</li>
+                        <li>Menyentuh permukaan yang terkontaminasi lalu menyentuh wajah</li>
+                        <li>Menghirup udara di ruangan tertutup dengan orang yang terinfeksi</li>
+                    </ul>
+                </div>
+                <div class="content-box">
+                    <h3>Kelompok Risiko Tinggi</h3>
+                    <p>Kelompok berikut memiliki risiko lebih tinggi mengalami penyakit parah:</p>
+                    <ul>
+                        <li>Lansia (berusia 65 tahun ke atas)</li>
+                        <li>Orang dengan penyakit komorbid (jantung, diabetes, hipertensi)</li>
+                        <li>Orang dengan sistem imun lemah</li>
+                        <li>Ibu hamil</li>
+                    </ul>
+                </div>
+                <div class="content-box">
+                    <h3>Pemeriksaan & Diagnosis</h3>
+                    <p>Diagnosis COVID-19 dapat dilakukan melalui:</p>
+                    <ul>
+                        <li>Tes RT-PCR (tes molekuler)</li>
+                        <li>Tes Antigen</li>
+                        <li>Tes Antibodi</li>
+                    </ul>
+                    <p>Konsultasikan dengan petugas kesehatan untuk pemeriksaan lebih lanjut.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gejala Section -->
+    <section id="gejala" class="section">
+        <div class="container">
+            <h2>Gejala COVID-19</h2>
+            <p class="intro-text">Gejala COVID-19 dapat muncul 2-14 hari setelah terekspos virus.</p>
+            
+            <div class="symptoms-container">
+                <div class="symptom-category">
+                    <h3>Gejala Umum</h3>
+                    <div class="symptom-list">
+                        <div class="symptom-item">
+                            <span class="symptom-icon">🤒</span>
+                            <div class="symptom-info">
+                                <strong>Demam</strong>
+                                <p>Suhu tubuh 38°C atau lebih tinggi</p>
+                            </div>
+                        </div>
+                        <div class="symptom-item">
+                            <span class="symptom-icon">🤧</span>
+                            <div class="symptom-info">
+                                <strong>Batuk Kering</strong>
+                                <p>Batuk yang persisten dan kering</p>
+                            </div>
+                        </div>
+                        <div class="symptom-item">
+                            <span class="symptom-icon">😴</span>
+                            <div class="symptom-info">
+                                <strong>Kelelahan</strong>
+                                <p>Merasa lelah dan lemas yang tidak biasa</p>
+                            </div>
+                        </div>
+                        <div class="symptom-item">
+                            <span class="symptom-icon">👃</span>
+                            <div class="symptom-info">
+                                <strong>Hilang Penciuman/Perasa</strong>
+                                <p>Kehilangan indera penciuman atau perasa tiba-tiba</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="symptom-category">
+                    <h3>Gejala Lainnya</h3>
+                    <div class="symptom-list">
+                        <div class="symptom-item">
+                            <span class="symptom-icon">🤕</span>
+                            <div class="symptom-info">
+                                <strong>Sakit Kepala</strong>
+                                <p>Sakit kepala yang berkepanjangan</p>
+                            </div>
+                        </div>
+                        <div class="symptom-item">
+                            <span class="symptom-icon">😩</span>
+                            <div class="symptom-info">
+                                <strong>Sesak Napas</strong>
+                                <p>Kesulitan bernapas, terutama dalam aktivitas</p>
+                            </div>
+                        </div>
+                        <div class="symptom-item">
+                            <span class="symptom-icon">🤮</span>
+                            <div class="symptom-info">
+                                <strong>Mual & Diare</strong>
+                                <p>Gangguan pencernaan dan diare</p>
+                            </div>
+                        </div>
+                        <div class="symptom-item">
+                            <span class="symptom-icon">🦠</span>
+                            <div class="symptom-info">
+                                <strong>Sakit Tenggorokan</strong>
+                                <p>Sakit tenggorokan dan nyeri saat menelan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="warning-box">
+                <strong>⚠️ Segera Cari Pertolongan Medis Jika:</strong>
+                <ul>
+                    <li>Sesak napas yang parah</li>
+                    <li>Nyeri atau tekanan dada yang persisten</li>
+                    <li>Kebingungan atau kesulitan bangun</li>
+                    <li>Bibir atau wajah membiru</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pencegahan Section -->
+    <section id="pencegahan" class="section">
+        <div class="container">
+            <h2>Pencegahan COVID-19</h2>
+            
+            <div class="prevention-grid">
+                <div class="prevention-card">
+                    <div class="prevention-number">1</div>
+                    <h3>Vaksinasi</h3>
+                    <p>Dapatkan vaksin COVID-19 sesuai jadwal yang ditentukan. Vaksin adalah cara terbaik untuk melindungi diri dan orang lain.</p>
+                </div>
+                <div class="prevention-card">
+                    <div class="prevention-number">2</div>
+                    <h3>Cuci Tangan</h3>
+                    <p>Cuci tangan dengan sabun dan air mengalir selama minimal 20 detik, terutama sebelum makan dan setelah dari luar rumah.</p>
+                </div>
+                <div class="prevention-card">
+                    <div class="prevention-number">3</div>
+                    <h3>Gunakan Masker</h3>
+                    <p>Gunakan masker medis atau N95 di tempat umum, terutama saat ada kasus COVID-19 yang tinggi.</p>
+                </div>
+                <div class="prevention-card">
+                    <div class="prevention-number">4</div>
+                    <h3>Jaga Jarak</h3>
+                    <p>Jaga jarak minimal 1 meter dari orang lain, terutama mereka yang sedang sakit.</p>
+                </div>
+                <div class="prevention-card">
+                    <div class="prevention-number">5</div>
+                    <h3>Hindari Keramaian</h3>
+                    <p>Hindari keramaian dan tempat berventilasi buruk jika memungkinkan.</p>
+                </div>
+                <div class="prevention-card">
+                    <div class="prevention-number">6</div>
+                    <h3>Kesehatan Gaya Hidup</h3>
+                    <p>Tidur cukup, makan sehat, olahraga teratur, dan kelola stres untuk memperkuat sistem imun.</p>
+                </div>
+                <div class="prevention-card">
+                    <div class="prevention-number">7</div>
+                    <h3>Etika Batuk</h3>
+                    <p>Saat batuk atau bersin, tutup mulut dengan siku atau tisu, bukan dengan tangan.</p>
+                </div>
+                <div class="prevention-card">
+                    <div class="prevention-number">8</div>
+                    <h3>Desinfeksi Permukaan</h3>
+                    <p>Bersihkan dan disinfeksi permukaan yang sering disentuh secara berkala.</p>
+                </div>
+            </div>
+
+            <div class="tips-box">
+                <h3>💡 Tips Tambahan</h3>
+                <ul>
+                    <li>Isolasi diri jika Anda positif COVID-19 atau menunjukkan gejala</li>
+                    <li>Hubungi tenaga kesehatan jika gejala memburuk</li>
+                    <li>Jangan berbagi peralatan makan, minum, atau pribadi dengan orang lain</li>
+                    <li>Ventilasi ruangan dengan baik</li>
+                    <li>Pantau kesehatan diri sendiri dan keluarga secara berkala</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section id="kontak" class="section">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            <p class="intro-text">Untuk informasi lebih lanjut atau jika Anda memiliki pertanyaan, silakan hubungi kami.</p>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h3>📞 Hotline Darurat</h3>
+                    <p><strong>119 ext. 9</strong></p>
+                    <p class="contact-desc">Layanan darurat kesehatan 24 jam</p>
+                </div>
+                <div class="contact-card">
+                    <h3>🏥 Kementerian Kesehatan RI</h3>
+                    <p><strong>+62-274-544-038</strong></p>
+                    <p class="contact-desc">Informasi resmi COVID-19</p>
+                </div>
+                <div class="contact-card">
+                    <h3>💬 Media Sosial</h3>
+                    <p><strong>@kemkesri</strong></p>
+                    <p class="contact-desc">Ikuti untuk update terbaru</p>
+                </div>
+                <div class="contact-card">
+                    <h3>🌐 Website Resmi</h3>
+                    <p><strong>covid19.go.id</strong></p>
+                    <p class="contact-desc">Informasi dan data resmi</p>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h3>Kirim Pesan</h3>
+                <form onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 COVID-19 Information Center. by sutikno.</p>
+            <p>Informasi yang disediakan adalah berdasarkan data resmi dari WHO dan Kementerian Kesehatan RI.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
